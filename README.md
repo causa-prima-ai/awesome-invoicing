@@ -42,6 +42,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | [sevDesk](https://sevdesk.de) | ⚠️ generator only | ✅ | ❌ | ⚠️ generator only | Web · API |
 | [Lexware Office](https://www.lexware.de/lexware-office) | ❌ | ✅ | ⚠️ community MCP | ❌ | Web · API |
 | [easybill](https://www.easybill.de) | ✅ (50 docs/mo) | ✅ | ❌ | ❌ | Web · API |
+| [FacturNorm](https://facturnorm.com/) | ⚠️ validator only | ✅ | ❌ | ⚠️ validator only | Web |
 | [PDF24 e-invoice](https://tools.pdf24.org/de/elektronische-rechnung-erstellen) | ✅ | ✅ | ❌ | ✅ | Web |
 | [kostenlose-erechnung.de](https://kostenlose-erechnung.de/xrechnung-generator/) | ✅ | ✅ | ❌ | ✅ | Web |
 | [B2Brouter](https://www.b2brouter.net/) | ✅ (SMB tier) | ✅ | ❌ | ❌ | Web · API |
@@ -84,6 +85,7 @@ No-signup or free-tier tools for quickly producing a PDF invoice. Most are US/gl
 Tools that produce structured, standards-compliant e-invoices — required for public-sector and, increasingly, B2B invoicing across the EU.
 
 - **[kostenlose-erechnung.de](https://kostenlose-erechnung.de/xrechnung-generator/)** — Free, no-signup XRechnung and ZUGFeRD generator with Leitweg-ID support. `Free` `EN 16931` `No signup` `🇩🇪`
+- **[FacturNorm](https://facturnorm.com/)** — EU-only converter turning existing PDF invoices into EN 16931 e-invoices (ZUGFeRD 2.5, XRechnung 3.0, Factur-X 1.09) with a free no-signup KoSIT, Schematron, and veraPDF validator. `Freemium` `EN 16931` `No signup` `🇩🇪` `🇫🇷`
 - **[PDF24 e-invoice generator](https://tools.pdf24.org/de/elektronische-rechnung-erstellen)** — Free no-signup ZUGFeRD and XRechnung generator from the well-known German PDF-tools brand. `Free` `EN 16931` `No signup` `🇩🇪`
 - **[xrechnung-erstellen.com](https://xrechnung-erstellen.com/)** — Free XRechnung generator with assisted data extraction. `Free` `EN 16931` `🇩🇪`
 - **[easybill](https://www.easybill.de)** — Cloud invoicing for SMEs and marketplace sellers, with a meaningful free tier (50 documents/month) and full e-invoice support. `Free tier` `EN 16931` `API` `🇩🇪`
