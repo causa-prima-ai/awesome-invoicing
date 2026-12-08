@@ -95,6 +95,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[B2Brouter](https://www.b2brouter.net/)** — Peppol Access Point with a free portal for SMEs and freelancers, plus a public REST API. `Free tier` `EN 16931` `Peppol` `API`
 - **[Storecove](https://www.storecove.com/)** — Developer-first Peppol Access Point with a RESTful JSON API and a free sandbox. `Paid` `Peppol` `API`
 - **[Qonto](https://qonto.com/de)** — EU SMB neobank bundling a compliant e-invoicing module into its business account. `Paid` `EN 16931` `Banking` `API`
+- **[WooFacture](https://woofacture.com/)** — WordPress plugin for WooCommerce that generates a gap-free numbered PDF/A-3 invoice with embedded Factur-X (EN 16931) XML for each completed order, and credit notes on refunds; 14-day trial, online demo generator without account. `Paid` `EN 16931` `🇫🇷`
 
 ## Freelancer & small-business suites
 
