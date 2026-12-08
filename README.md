@@ -37,6 +37,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 |------|:---:|:---:|:---:|:---:|---|
 | [Scribo](https://causa-prima-scribo.vercel.app/) | ✅ | ✅ | ✅ | ✅ | Web · API · MCP · Skill · CLI |
 | [einvoice-mcp](https://glama.ai/mcp/servers/makririch/einvoice-mcp) | ✅ | ✅ (XRechnung) | ✅ | ✅ | MCP |
+| [fudaut-erechnung-bmf-mcp](https://github.com/iisakovbusiness-wq/fudaut-erechnung-bmf-mcp) | ✅ | ✅ (validator) | ✅ | ✅ | Web · MCP · CLI |
 | [Invoice My Clients MCP](https://www.invoicemyclients.com/features/mcp-server) | ❌ | ❌ | ✅ | ❌ | MCP · Web |
 | [Zoho Invoice](https://www.zoho.com/invoice/) | ✅ | ❌ | ⚠️ in-app (Zia) | ❌ | Web · API · Mobile |
 | [sevDesk](https://sevdesk.de) | ⚠️ generator only | ✅ | ❌ | ⚠️ generator only | Web · API |
@@ -58,6 +59,7 @@ Tools you operate by asking, rather than by filling out a form — via MCP serve
 
 - **[Scribo](https://causa-prima-scribo.vercel.app/)** — Free, conversational e-invoicing that generates EN 16931–compliant invoices (ZUGFeRD, XRechnung, Peppol BIS) from natural language. Runs as an MCP server, a Claude skill, a CLI, a public API, and a web app — no signup required to create your first invoice. `Free forever` `EN 16931` `MCP` `Skill` `CLI` `No signup`
 - **[einvoice-mcp](https://glama.ai/mcp/servers/makririch/einvoice-mcp)** — Open-source MCP server that creates and validates German XRechnung e-invoices from an assistant. `Free` `EN 16931` `MCP`
+- **[fudaut-erechnung-bmf-mcp](https://github.com/iisakovbusiness-wq/fudaut-erechnung-bmf-mcp)** — Open-source MIT-licensed MCP server, CLI, and zero-upload [web validator](https://www.fudaut.com/en/e-rechnung-check) for German EN 16931, XRechnung 3.0, ZUGFeRD 2.3 (PDF/A-3 XMP), BMF 15.10.2026 rules, credit note math, and GAEB DA XML. `Free forever` `EN 16931` `MCP` `CLI` `No signup`
 - **[Invoice Generator MCP (M1Vision)](https://smithery.ai/server/@M1Vision/invoice-mcp)** — MCP server that turns natural-language requests into PDF invoices; published on Smithery. `Free` `MCP`
 - **[invoice-mcp (markslorach)](https://github.com/markslorach/invoice-mcp)** — MCP server that generates PDF invoices from natural language with an editable template. `Free` `MCP`
 - **[Invoice My Clients MCP](https://www.invoicemyclients.com/features/mcp-server)** — MCP server bundled with a hosted SaaS; create invoices and log billable hours from an assistant. `Paid` `MCP`
