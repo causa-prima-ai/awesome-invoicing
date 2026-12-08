@@ -38,6 +38,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | [Scribo](https://causa-prima-scribo.vercel.app/) | ✅ | ✅ | ✅ | ✅ | Web · API · MCP · Skill · CLI |
 | [einvoice-mcp](https://glama.ai/mcp/servers/makririch/einvoice-mcp) | ✅ | ✅ (XRechnung) | ✅ | ✅ | MCP |
 | [Invoice My Clients MCP](https://www.invoicemyclients.com/features/mcp-server) | ❌ | ❌ | ✅ | ❌ | MCP · Web |
+| [XRechnung Pro](https://xrechnung-pro.de) | ⚠️ 3 invoices/mo | ✅ | ✅ | ✅ | Web · API · MCP |
 | [Zoho Invoice](https://www.zoho.com/invoice/) | ✅ | ❌ | ⚠️ in-app (Zia) | ❌ | Web · API · Mobile |
 | [sevDesk](https://sevdesk.de) | ⚠️ generator only | ✅ | ❌ | ⚠️ generator only | Web · API |
 | [Lexware Office](https://www.lexware.de/lexware-office) | ❌ | ✅ | ⚠️ community MCP | ❌ | Web · API |
@@ -86,6 +87,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[kostenlose-erechnung.de](https://kostenlose-erechnung.de/xrechnung-generator/)** — Free, no-signup XRechnung and ZUGFeRD generator with Leitweg-ID support. `Free` `EN 16931` `No signup` `🇩🇪`
 - **[PDF24 e-invoice generator](https://tools.pdf24.org/de/elektronische-rechnung-erstellen)** — Free no-signup ZUGFeRD and XRechnung generator from the well-known German PDF-tools brand. `Free` `EN 16931` `No signup` `🇩🇪`
 - **[xrechnung-erstellen.com](https://xrechnung-erstellen.com/)** — Free XRechnung generator with assisted data extraction. `Free` `EN 16931` `🇩🇪`
+- **[XRechnung Pro](https://xrechnung-pro.de)** — Web form, HTTP API and MCP server that create XRechnung and ZUGFeRD files, each checked with the KoSIT validator; 3 invoices a month free without signup. `Freemium` `EN 16931` `No signup` `MCP` `API` `🇩🇪`
 - **[easybill](https://www.easybill.de)** — Cloud invoicing for SMEs and marketplace sellers, with a meaningful free tier (50 documents/month) and full e-invoice support. `Free tier` `EN 16931` `API` `🇩🇪`
 - **[sevDesk](https://sevdesk.de)** — Popular German cloud invoicing and accounting suite; also runs a free public e-invoice generator. `Paid` `Free generator` `EN 16931` `🇩🇪`
 - **[Lexware Office](https://www.lexware.de/lexware-office)** — Market-leading German cloud accounting and invoicing suite; a community MCP server exists. `Paid` `EN 16931` `API` `🇩🇪`
