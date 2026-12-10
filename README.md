@@ -51,6 +51,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | [Invoice Simple](https://www.invoicesimple.com/invoice-generator) | ⚠️ freemium | ❌ | ❌ | ✅ | Web · Mobile |
 | [FreshBooks](https://www.freshbooks.com/) | ❌ | ❌ | ⚠️ light | ❌ | Web · API · Mobile |
 | [Bonsai](https://www.hellobonsai.com/) | ❌ | ❌ | ⚠️ light | ❌ | Web · Mobile |
+| [Revzilo](https://revzilo.com/) | ✅ ($0 plan; optional paid plans) | ❌ not advertised | ❌ not advertised | ❌ account required; separate demo available | Web |
 
 ## AI-native & conversational
 
@@ -107,6 +108,8 @@ Broader tools where invoicing is one feature among CRM, contracts, time-tracking
 - **[Indy](https://weareindy.com/)** — All-in-one freelancer suite with a genuine free tier and AI assistance for contracts and proposals. `Free tier`
 - **[Square Invoices](https://squareup.com/us/en/invoices)** — Free invoicing tied to the Square payments ecosystem. `Free` `Payments`
 - **[Zoho Invoice](https://www.zoho.com/invoice/)** — See [AI-native & conversational](#ai-native--conversational); notable here for its forever-free plan. `Free forever` `API`
+
+- **[Revzilo](https://revzilo.com/)** — Web invoicing for freelancers and small service businesses with unlimited customers and invoices on a $0 plan, estimates and recurring invoice templates; optional paid plans and online payment fees are separate. `Free tier` `Freemium`
 
 ## Enterprise compliance networks
 
