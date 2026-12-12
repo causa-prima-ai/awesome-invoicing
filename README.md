@@ -44,6 +44,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | [easybill](https://www.easybill.de) | ✅ (50 docs/mo) | ✅ | ❌ | ❌ | Web · API |
 | [PDF24 e-invoice](https://tools.pdf24.org/de/elektronische-rechnung-erstellen) | ✅ | ✅ | ❌ | ✅ | Web |
 | [kostenlose-erechnung.de](https://kostenlose-erechnung.de/xrechnung-generator/) | ✅ | ✅ | ❌ | ✅ | Web |
+| [LightningPDF](https://lightningpdf.dev/de/zugferd-api) | ⚠️ marked test invoices only | ✅ (ZUGFeRD, XRechnung) | ❌ | API |
 | [B2Brouter](https://www.b2brouter.net/) | ✅ (SMB tier) | ✅ | ❌ | ❌ | Web · API |
 | [Qonto](https://qonto.com/de) | ⚠️ with account | ✅ | ❌ | ❌ | Web · API · Mobile |
 | [Wave](https://www.waveapps.com/) | ✅ | ❌ | ❌ | ❌ | Web · Mobile |
@@ -92,6 +93,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[Accountable](https://www.accountable.de)** — English-first freelancer tax and invoicing app with native EN 16931 support; strong in Germany and Belgium. `Freemium` `EN 16931` `🇩🇪` `🇧🇪`
 - **[Norman Finance](https://norman.finance)** — English-friendly accounting and invoicing for German freelancers, with a free tier. `Free tier` `EN 16931` `🇩🇪`
 - **[Papierkram](https://www.papierkram.de)** — German accounting with a project- and time-tracking-led invoicing workflow; free tier available. `Free tier` `EN 16931` `🇩🇪`
+- **[LightningPDF](https://lightningpdf.dev/de/zugferd-api)** — Hosted API that takes invoice data as JSON and returns ZUGFeRD PDFs or XRechnung XML, with marked test invoices on the free tier. `Free tier` `EN 16931` `API` 🇩🇪
 - **[B2Brouter](https://www.b2brouter.net/)** — Peppol Access Point with a free portal for SMEs and freelancers, plus a public REST API. `Free tier` `EN 16931` `Peppol` `API`
 - **[Storecove](https://www.storecove.com/)** — Developer-first Peppol Access Point with a RESTful JSON API and a free sandbox. `Paid` `Peppol` `API`
 - **[Qonto](https://qonto.com/de)** — EU SMB neobank bundling a compliant e-invoicing module into its business account. `Paid` `EN 16931` `Banking` `API`
