@@ -95,7 +95,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[Papierkram](https://www.papierkram.de)** — German accounting with a project- and time-tracking-led invoicing workflow; free tier available. `Free tier` `EN 16931` `🇩🇪`
 - **[B2Brouter](https://www.b2brouter.net/)** — Peppol Access Point with a free portal for SMEs and freelancers, plus a public REST API. `Free tier` `EN 16931` `Peppol` `API`
 - **[Storecove](https://www.storecove.com/)** — Developer-first Peppol Access Point with a RESTful JSON API and a free sandbox. `Paid` `Peppol` `API`
-- **[Sorgera Services](https://services.sorgera.com/germany/validator)** — Browser-based validator and converter for ZUGFeRD 2.5, XRechnung 3.0, Peppol BIS 3.0/3.1, UAE PINT AE, Factur-X 1.09, and KSeF FA(3), with no-code PDF templates in Sorgera Studio. Browser checks are free. Automated validation uses credits via REST API, CLI or MCP. `Free tier` `EN 16931` `Peppol` `No signup` `MCP` `CLI` `API` `🇩🇪`
+- **[Sorgera Services](https://services.sorgera.com/germany/validator)** — Browser-based validator and converter for ZUGFeRD 2.5, XRechnung 3.0, Peppol BIS 3.0/3.1, UAE PINT AE, Factur-X 1.09, and KSeF FA(3), with no-code PDF templates in Sorgera Studio. Browser checks are free. Automated validation via REST API, CLI or MCP uses prepaid or monthly credits. `Free tier` `EN 16931` `Peppol` `No signup` `MCP` `CLI` `API` `🇩🇪`
 - **[Qonto](https://qonto.com/de)** — EU SMB neobank bundling a compliant e-invoicing module into its business account. `Paid` `EN 16931` `Banking` `API`
 
 ## Freelancer & small-business suites
