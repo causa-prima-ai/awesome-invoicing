@@ -51,6 +51,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | [Invoice Simple](https://www.invoicesimple.com/invoice-generator) | ⚠️ freemium | ❌ | ❌ | ✅ | Web · Mobile |
 | [FreshBooks](https://www.freshbooks.com/) | ❌ | ❌ | ⚠️ light | ❌ | Web · API · Mobile |
 | [Bonsai](https://www.hellobonsai.com/) | ❌ | ❌ | ⚠️ light | ❌ | Web · Mobile |
+| [FacturRail Validator & Lite](https://zybric.com/tools/eu-einvoice-validator) | ✅ | ✅ | ❌ | ✅ | Web · WooCommerce |
 
 ## AI-native & conversational
 
@@ -95,6 +96,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[B2Brouter](https://www.b2brouter.net/)** — Peppol Access Point with a free portal for SMEs and freelancers, plus a public REST API. `Free tier` `EN 16931` `Peppol` `API`
 - **[Storecove](https://www.storecove.com/)** — Developer-first Peppol Access Point with a RESTful JSON API and a free sandbox. `Paid` `Peppol` `API`
 - **[Qonto](https://qonto.com/de)** — EU SMB neobank bundling a compliant e-invoicing module into its business account. `Paid` `EN 16931` `Banking` `API`
+- **[FacturRail EU E-Invoice Validator & Lite](https://zybric.com/tools/eu-einvoice-validator)** — Browser-local EN 16931, ZUGFeRD 2.3, and XRechnung 3.0 XML/PDF validator (zero file upload), paired with a free GPLv2 WooCommerce plugin for local PDF/A-3b and XRechnung generation. `Free` `EN 16931` `No signup` `🇩🇪`
 
 ## Freelancer & small-business suites
 
