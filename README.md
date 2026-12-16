@@ -95,6 +95,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[B2Brouter](https://www.b2brouter.net/)** — Peppol Access Point with a free portal for SMEs and freelancers, plus a public REST API. `Free tier` `EN 16931` `Peppol` `API`
 - **[Storecove](https://www.storecove.com/)** — Developer-first Peppol Access Point with a RESTful JSON API and a free sandbox. `Paid` `Peppol` `API`
 - **[Qonto](https://qonto.com/de)** — EU SMB neobank bundling a compliant e-invoicing module into its business account. `Paid` `EN 16931` `Banking` `API`
+- **[ValMatik](https://github.com/valmatik/valmatik)** — Open-source, zero-dependency Rust and WebAssembly e-invoice validator for EN 16931, Peppol BIS 3.0/3.1, and XRechnung, with a zero-upload browser X-Ray inspector at [valmatik.com](https://valmatik.com). `Free` `Open source` `EN 16931` `Peppol` `CLI` `No signup`
 
 ## Freelancer & small-business suites
 
