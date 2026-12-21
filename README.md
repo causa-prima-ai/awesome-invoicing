@@ -95,6 +95,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[B2Brouter](https://www.b2brouter.net/)** — Peppol Access Point with a free portal for SMEs and freelancers, plus a public REST API. `Free tier` `EN 16931` `Peppol` `API`
 - **[Storecove](https://www.storecove.com/)** — Developer-first Peppol Access Point with a RESTful JSON API and a free sandbox. `Paid` `Peppol` `API`
 - **[Qonto](https://qonto.com/de)** — EU SMB neobank bundling a compliant e-invoicing module into its business account. `Paid` `EN 16931` `Banking` `API`
+- **[EInvoiceLint](https://einvoicelint.com)** — Online validator, visual viewer, PDF-to-ZUGFeRD converter, and REST API for XRechnung, ZUGFeRD, Factur-X, and Peppol BIS 3 (KoSIT + Mustang, RAM-only in the EU, no signup required). `Free tier` `EN 16931` `Peppol` `API` `🇩🇪`
 
 ## Freelancer & small-business suites
 
