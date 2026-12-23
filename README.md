@@ -78,6 +78,7 @@ No-signup or free-tier tools for quickly producing a PDF invoice. Most are US/gl
 - **[Canva Invoices](https://www.canva.com/invoice/)** — Template-driven invoices inside Canva; strong on design, requires a Canva account. `Free` `Templates`
 - **[Wise Invoice Generator](https://wise.com/us/invoice-generator/)** — Free no-signup invoice templates aimed at cross-border freelancers. `Free` `No signup`
 - **[SumUp Invoices](https://www.sumup.com/en-gb/invoices/)** — Mobile-first invoicing inside SumUp's payment ecosystem (formerly Debitoor). `Free` `Payments` `Mobile`
+- **[OnceBill](https://oncebill.xiaomidi.fun/)** — Offline-first browser invoice and estimate PDF generator with exact integer-cent tax/deposit calculations and local IndexedDB storage, no account required. `Freemium` `No signup` `Templates`
 
 ## E-invoicing & compliance (EU / Germany)
 
