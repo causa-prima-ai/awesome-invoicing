@@ -36,6 +36,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | Tool | Free forever | EN 16931 e-invoicing | Conversational / AI-native | No signup to start | Surfaces |
 |------|:---:|:---:|:---:|:---:|---|
 | [Scribo](https://causa-prima-scribo.vercel.app/) | ✅ | ✅ | ✅ | ✅ | Web · API · MCP · Skill · CLI |
+| [LevelPDF](https://levelpdf.com/) | ✅ | ✅ | ✅ | ✅ | Web · API · MCP · Skill · CLI |
 | [einvoice-mcp](https://glama.ai/mcp/servers/makririch/einvoice-mcp) | ✅ | ✅ (XRechnung) | ✅ | ✅ | MCP |
 | [Invoice My Clients MCP](https://www.invoicemyclients.com/features/mcp-server) | ❌ | ❌ | ✅ | ❌ | MCP · Web |
 | [Zoho Invoice](https://www.zoho.com/invoice/) | ✅ | ❌ | ⚠️ in-app (Zia) | ❌ | Web · API · Mobile |
@@ -84,6 +85,7 @@ No-signup or free-tier tools for quickly producing a PDF invoice. Most are US/gl
 Tools that produce structured, standards-compliant e-invoices — required for public-sector and, increasingly, B2B invoicing across the EU.
 
 - **[kostenlose-erechnung.de](https://kostenlose-erechnung.de/xrechnung-generator/)** — Free, no-signup XRechnung and ZUGFeRD generator with Leitweg-ID support. `Free` `EN 16931` `No signup` `🇩🇪`
+- **[LevelPDF](https://levelpdf.com/)** — Free, no-signup local-browser EN 16931 e-invoice generator, validator, bulk XML-to-PDF converter, and Factur-X / ZUGFeRD PDF/A-3b & Peppol UBL suite, with a stateless REST API, MCP server, assistant skill, and CLI. `Free forever` `EN 16931` `Peppol` `No signup` `MCP` `Skill` `CLI` `API` `🇩🇪` `🇧🇪` `🇫🇷`
 - **[PDF24 e-invoice generator](https://tools.pdf24.org/de/elektronische-rechnung-erstellen)** — Free no-signup ZUGFeRD and XRechnung generator from the well-known German PDF-tools brand. `Free` `EN 16931` `No signup` `🇩🇪`
 - **[xrechnung-erstellen.com](https://xrechnung-erstellen.com/)** — Free XRechnung generator with assisted data extraction. `Free` `EN 16931` `🇩🇪`
 - **[easybill](https://www.easybill.de)** — Cloud invoicing for SMEs and marketplace sellers, with a meaningful free tier (50 documents/month) and full e-invoice support. `Free tier` `EN 16931` `API` `🇩🇪`
