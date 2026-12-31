@@ -44,6 +44,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | [easybill](https://www.easybill.de) | ✅ (50 docs/mo) | ✅ | ❌ | ❌ | Web · API |
 | [PDF24 e-invoice](https://tools.pdf24.org/de/elektronische-rechnung-erstellen) | ✅ | ✅ | ❌ | ✅ | Web |
 | [kostenlose-erechnung.de](https://kostenlose-erechnung.de/xrechnung-generator/) | ✅ | ✅ | ❌ | ✅ | Web |
+| [Liebreich WooCommerce XRechnung](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd) | ⚠️ free core | ✅ (UBL/CII XML) | ❌ | ✅ | WordPress · WooCommerce |
 | [B2Brouter](https://www.b2brouter.net/) | ✅ (SMB tier) | ✅ | ❌ | ❌ | Web · API |
 | [Qonto](https://qonto.com/de) | ⚠️ with account | ✅ | ❌ | ❌ | Web · API · Mobile |
 | [Wave](https://www.waveapps.com/) | ✅ | ❌ | ❌ | ❌ | Web · Mobile |
@@ -95,6 +96,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[B2Brouter](https://www.b2brouter.net/)** — Peppol Access Point with a free portal for SMEs and freelancers, plus a public REST API. `Free tier` `EN 16931` `Peppol` `API`
 - **[Storecove](https://www.storecove.com/)** — Developer-first Peppol Access Point with a RESTful JSON API and a free sandbox. `Paid` `Peppol` `API`
 - **[Qonto](https://qonto.com/de)** — EU SMB neobank bundling a compliant e-invoicing module into its business account. `Paid` `EN 16931` `Banking` `API`
+- **[Liebreich WooCommerce XRechnung](https://github.com/Liebreich-Software/woocommerce-xrechnung-zugferd)** — Local WooCommerce plugin that generates XRechnung 3.0.2 (UBL 2.1) and ZUGFeRD 2.3 (CII) XML in PHP without cloud uploads (GPLv2+ free core); paid Pro editions add DATEV EXTF export and automatic email attachments. `Freemium` `EN 16931` `No signup` `🇩🇪`
 
 ## Freelancer & small-business suites
 
