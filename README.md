@@ -45,6 +45,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | [PDF24 e-invoice](https://tools.pdf24.org/de/elektronische-rechnung-erstellen) | ✅ | ✅ | ❌ | ✅ | Web |
 | [kostenlose-erechnung.de](https://kostenlose-erechnung.de/xrechnung-generator/) | ✅ | ✅ | ❌ | ✅ | Web |
 | [B2Brouter](https://www.b2brouter.net/) | ✅ (SMB tier) | ✅ | ❌ | ❌ | Web · API |
+| [Docfaro](https://docfaro.com/) | ⚠️ (free tools) | ⚠️ (XRechnung pre-check) | ❌ | ✅ | Web |
 | [Qonto](https://qonto.com/de) | ⚠️ with account | ✅ | ❌ | ❌ | Web · API · Mobile |
 | [Wave](https://www.waveapps.com/) | ✅ | ❌ | ❌ | ❌ | Web · Mobile |
 | [PayPal Invoicing](https://www.paypal.com/us/business/accept-payments/invoice) | ✅ | ❌ | ❌ | ⚠️ PayPal account | Web · API · Mobile |
@@ -93,6 +94,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[Norman Finance](https://norman.finance)** — English-friendly accounting and invoicing for German freelancers, with a free tier. `Free tier` `EN 16931` `🇩🇪`
 - **[Papierkram](https://www.papierkram.de)** — German accounting with a project- and time-tracking-led invoicing workflow; free tier available. `Free tier` `EN 16931` `🇩🇪`
 - **[B2Brouter](https://www.b2brouter.net/)** — Peppol Access Point with a free portal for SMEs and freelancers, plus a public REST API. `Free tier` `EN 16931` `Peppol` `API`
+- **[Docfaro](https://docfaro.com/)** — Browser-based viewers for XRechnung, ZUGFeRD/Factur-X, Peppol UBL, FatturaPA and signed `.p7m` files; its XRechnung pre-check explains selected EN 16931 and XRechnung findings, and files are processed locally in the browser. `Free` `EN 16931` `No signup` `🇩🇪`
 - **[Storecove](https://www.storecove.com/)** — Developer-first Peppol Access Point with a RESTful JSON API and a free sandbox. `Paid` `Peppol` `API`
 - **[Qonto](https://qonto.com/de)** — EU SMB neobank bundling a compliant e-invoicing module into its business account. `Paid` `EN 16931` `Banking` `API`
 
