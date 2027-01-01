@@ -41,6 +41,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | [Zoho Invoice](https://www.zoho.com/invoice/) | ✅ | ❌ | ⚠️ in-app (Zia) | ❌ | Web · API · Mobile |
 | [sevDesk](https://sevdesk.de) | ⚠️ generator only | ✅ | ❌ | ⚠️ generator only | Web · API |
 | [Lexware Office](https://www.lexware.de/lexware-office) | ❌ | ✅ | ⚠️ community MCP | ❌ | Web · API |
+| [Faktum](https://cleverfern.com/apps/faktum) | ⚠️ viewer + 3 e-invoices | ✅ | ❌ | ✅ | macOS · iOS · iPadOS |
 | [easybill](https://www.easybill.de) | ✅ (50 docs/mo) | ✅ | ❌ | ❌ | Web · API |
 | [PDF24 e-invoice](https://tools.pdf24.org/de/elektronische-rechnung-erstellen) | ✅ | ✅ | ❌ | ✅ | Web |
 | [kostenlose-erechnung.de](https://kostenlose-erechnung.de/xrechnung-generator/) | ✅ | ✅ | ❌ | ✅ | Web |
@@ -92,6 +93,7 @@ Tools that produce structured, standards-compliant e-invoices — required for p
 - **[Accountable](https://www.accountable.de)** — English-first freelancer tax and invoicing app with native EN 16931 support; strong in Germany and Belgium. `Freemium` `EN 16931` `🇩🇪` `🇧🇪`
 - **[Norman Finance](https://norman.finance)** — English-friendly accounting and invoicing for German freelancers, with a free tier. `Free tier` `EN 16931` `🇩🇪`
 - **[Papierkram](https://www.papierkram.de)** — German accounting with a project- and time-tracking-led invoicing workflow; free tier available. `Free tier` `EN 16931` `🇩🇪`
+- **[Faktum](https://cleverfern.com/apps/faktum)** — Offline-first native Apple app (macOS, iOS, iPadOS) for DIN 5008 PDFs, XRechnung 3.0.2, ZUGFeRD 2.3, and Factur-X e-invoices, with a permanently free offline XML/PDF viewer and optional one-time purchase. `Freemium` `EN 16931` `No signup` `Mobile` `🇩🇪` `🇫🇷`
 - **[B2Brouter](https://www.b2brouter.net/)** — Peppol Access Point with a free portal for SMEs and freelancers, plus a public REST API. `Free tier` `EN 16931` `Peppol` `API`
 - **[Storecove](https://www.storecove.com/)** — Developer-first Peppol Access Point with a RESTful JSON API and a free sandbox. `Paid` `Peppol` `API`
 - **[Qonto](https://qonto.com/de)** — EU SMB neobank bundling a compliant e-invoicing module into its business account. `Paid` `EN 16931` `Banking` `API`
