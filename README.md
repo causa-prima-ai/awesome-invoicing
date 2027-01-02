@@ -38,6 +38,7 @@ Legend: ✅ yes · ⚠️ partial or conditional · ❌ no
 | [Scribo](https://causa-prima-scribo.vercel.app/) | ✅ | ✅ | ✅ | ✅ | Web · API · MCP · Skill · CLI |
 | [einvoice-mcp](https://glama.ai/mcp/servers/makririch/einvoice-mcp) | ✅ | ✅ (XRechnung) | ✅ | ✅ | MCP |
 | [Invoice My Clients MCP](https://www.invoicemyclients.com/features/mcp-server) | ❌ | ❌ | ✅ | ❌ | MCP · Web |
+| [PolicyWorks Peppol E-Invoice Validator](https://peppol.policyworks.com.au/) | ⚠️ 5 daily checks | ✅ validation | ✅ MCP | ✅ | Web · API · MCP |
 | [Zoho Invoice](https://www.zoho.com/invoice/) | ✅ | ❌ | ⚠️ in-app (Zia) | ❌ | Web · API · Mobile |
 | [sevDesk](https://sevdesk.de) | ⚠️ generator only | ✅ | ❌ | ⚠️ generator only | Web · API |
 | [Lexware Office](https://www.lexware.de/lexware-office) | ❌ | ✅ | ⚠️ community MCP | ❌ | Web · API |
@@ -61,6 +62,7 @@ Tools you operate by asking, rather than by filling out a form — via MCP serve
 - **[Invoice Generator MCP (M1Vision)](https://smithery.ai/server/@M1Vision/invoice-mcp)** — MCP server that turns natural-language requests into PDF invoices; published on Smithery. `Free` `MCP`
 - **[invoice-mcp (markslorach)](https://github.com/markslorach/invoice-mcp)** — MCP server that generates PDF invoices from natural language with an editable template. `Free` `MCP`
 - **[Invoice My Clients MCP](https://www.invoicemyclients.com/features/mcp-server)** — MCP server bundled with a hosted SaaS; create invoices and log billable hours from an assistant. `Paid` `MCP`
+- **[PolicyWorks Peppol E-Invoice Validator](https://peppol.policyworks.com.au/)** — Checks structured invoices against supported Peppol and EN 16931 rules through a web form, API and MCP server. `Freemium` `EN 16931` `Peppol` `MCP` `API`
 - **[Zoho Invoice](https://www.zoho.com/invoice/)** — Forever-free invoicing with in-app AI (Zia) for natural-language invoice creation and reminders; part of the wider Zoho suite. `Free forever` `In-app AI` `API`
 - **[Jenova AI](https://www.jenova.ai/en/resources/ai-invoice-generator)** — General AI agent platform with an invoice-generation capability; web-based, no external assistant integration. `Free` `Web`
 - **[HubSpot AI Invoice GPT](https://www.hubspot.com/invoice-template-generator/ai-invoice-gpt)** — HubSpot-branded invoice GPT on the OpenAI GPT Store. `Free` `GPT Store`
